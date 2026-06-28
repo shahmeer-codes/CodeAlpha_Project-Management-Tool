@@ -84,7 +84,6 @@ const Projects = () => {
                                 </div>
                                 <h3 className="text-gray-900 font-medium mb-1">No projects yet</h3>
                                 <p className="text-sm text-gray-500 mb-4">Get started by creating your first project.</p>
-                                <button className="btn-secondary text-sm">Create Project</button>
                             </div>
                         ) : (
                             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
