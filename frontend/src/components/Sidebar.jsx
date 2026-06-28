@@ -23,7 +23,6 @@ const Sidebar = () => {
         { name: 'Projects', href: '/dashboard/projects', icon: FiHome },
         { name: 'My Tasks', href: '/dashboard/tasks', icon: FiCheckSquare },
         { name: 'Notifications', href: '/dashboard/notifications', icon: FiBell },
-        { name: 'Messages', href: '/dashboard/messages', icon: FiMessageSquare },
         { name: 'Profile', href: '/dashboard/profile', icon: FiUser },
         { name: 'Settings', href: '/dashboard/settings', icon: FiSettings },
     ];
